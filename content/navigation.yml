@@ -1,5 +1,7 @@
 navigation:
+  - href: /slideshows
+    label: Slideshows
   - href: /search
-    label: Works
+    label: Browse
   - href: /about
     label: About

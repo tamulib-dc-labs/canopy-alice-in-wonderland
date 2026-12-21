@@ -1,4 +1,4 @@
-title: Site title
+title: "The Faces of Alice in Wonderland"
 collection:
   - https://digitalcollections.library.tamu.edu/do/55912690-a3db-4bdd-80ef-f34560366900/metadata/iiifmanifest3collection/default.jsonld
 metadata:
@@ -7,7 +7,8 @@ metadata:
   - Subject
   - Date
 featured:
-  - https://digitalcollections.library.tamu.edu/do/e215a2a6-e67e-4c32-9088-5bcf0c22e2e3/metadata/iiifmanifest/default.jsonld
+  - https://digitalcollections.library.tamu.edu/do/2984495b-b28f-4b50-83b2-4da8ceacb09d/metadata/iiifmanifest/default.jsonld
+  - https://digitalcollections.library.tamu.edu/do/51f79014-8859-44cd-866c-8cc0cd9b3a0e/metadata/iiifmanifest/default.jsonld
 search:
   page:
     title: Browse

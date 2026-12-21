@@ -1,45 +1,46 @@
 ---
-title: Homepage example
-description: This is a homapage example for a Canopy IIIF project template.
-image: https://iiif.dc.library.northwestern.edu/iiif/3/138a94b0-175a-4152-98c7-df58661ce7d5/950,520,7100,4740/!1200,630/0/default.jpg
+title: Welcome to Wonderland
+description: Images of Alice by artists around the world, from Sir John Tenniel onward. An exhibit of Cushing Memorial Library & Archives, Texas A&M University Libraries.
+image: https://api.library.tamu.edu/iiif/2/76be4a02-29b0-37e3-a318-48469fa85f17/full/!1200,630/0/default.jpg
+referencedManifests:
+  - https://digitalcollections.library.tamu.edu/do/2984495b-b28f-4b50-83b2-4da8ceacb09d/metadata/iiifmanifest/default.jsonld
+  - https://digitalcollections.library.tamu.edu/do/51f79014-8859-44cd-866c-8cc0cd9b3a0e/metadata/iiifmanifest/default.jsonld
 ---
 
-<Interstitials.Hero
-  headline="Use this Canopy IIIF template to create a new digital project"
-  description="This starter is yours to configure, add context to, and publish a collection that fits your project."
-  background="theme"
-  random={true}
+<LandingHero
+  superhead="Cushing Memorial Library & Archives"
+  headline="“Who in the world am I? Ah, that's the great puzzle!”: The Faces of Alice in Wonderland"
+  description="Images of Alice by artists around the world, beginning with her original illustrator, Sir John Tenniel."
   links={[
-    {
-      href: "/about/get-started",
-      title: "Get Started",
-      type: "primary",
-    },
-    {
-      href: "https://nulib-ds.github.io/canopy/docs/",
-      title: "Read documentation",
-      type: "secondary",
-    },
+    {href: "/slideshows", title: "View slideshows", type: "primary"},
+    {href: "/search", title: "Browse all items", type: "secondary"},
   ]}
 />
 
 <Container>
 
-## Getting started
+## Introduction: Welcome to Wonderland!
 
-Canopy IIIF is an open-source static site generator designed for IIIF collections. This template is ready for your collection, context, and publishing.
+### “…I was a different person then…”
 
-### Point to your collection
+{/* TODO: Replace with the curators' original introduction from the Spotlight homepage. */}
 
-- Open `canopy.yml` and set `collection` to the IIIF Collection you want to feature.
-- Review `metadata` and `featured` entries—adjust them to suit the facets and works you want to highlight.
+In the Alice books, identity is never fixed: Alice is regularly mistaken for someone else, and her sense of who she is is questioned again and again. This exhibit gathers images of Alice by artists from around the world, beginning with Sir John Tenniel, her original illustrator.
 
-### Tune layouts and pages
+The physical exhibit was displayed on the first floor of Cushing Memorial Library & Archives in August 2018. Items are drawn primarily from Cushing's Children's Collection, with additional works from the Kelsey Illustrators Collection.
 
-- Customize `content/index.mdx`, `content/about/`, and add new folders under `content/` for exhibits or guides.
-- Modify `content/works/_layout.mdx` to control how individual manifests render.
-- Update `content/_app.mdx` to adjust site-wide structure.
-- Browse the component catalog and usage patterns in the docs to extend the narrative beyond default manifests.
+*Jeremy Brett and Wendy Mackey, curators*
+
+<ReferencedItems>
+  <h2>Through the Looking-Glass</h2>
+</ReferencedItems>
+
+<ButtonWrapper variant="interstitial" text="Step through the looking-glass">
+  <Button href="/slideshows/the-many-faces-of-alice" label="The Many Faces of Alice" />
+  <Button href="/slideshows/the-jabberwock" label="The Jabberwock" variant="secondary" />
+</ButtonWrapper>
+
+## More from the exhibit
 
 <RelatedItems top={3} />
 

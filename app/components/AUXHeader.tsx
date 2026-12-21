@@ -63,7 +63,11 @@ const SiteSearch = () => (
 
 const LIB = "https://library.tamu.edu";
 
-const navigation = [
+type NavLink = { href: string; label: string };
+
+// Fallback only; pass `navigation` from content/_app.mdx so the header
+// matches content/navigation.yml.
+const defaultNavigation: NavLink[] = [
   { href: "/search", label: "Search" },
 ];
 
@@ -158,7 +162,13 @@ const Dropdowns = ({ idSuffix }: { idSuffix: string }) => (
   </>
 );
 
-export default function AUXHeader({ title = "Site Title" }: { title?: string }) {
+export default function AUXHeader({
+  title = "Site Title",
+  navigation = defaultNavigation,
+}: {
+  title?: string;
+  navigation?: NavLink[];
+}) {
   return (
     <div className="aux-chrome">
       <div aria-label="Skip Navigation" role="navigation">

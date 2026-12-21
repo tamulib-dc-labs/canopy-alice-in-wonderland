@@ -3,7 +3,7 @@ import {Meta, Stylesheet} from "@canopy-iiif/app/head";
 export function Head() {
   return (
     <>
-      <Meta siteTitle="Site Title" />
+      <Meta siteTitle="The Faces of Alice in Wonderland" />
       <Stylesheet />
       <link rel="icon" href="/favicon.ico" />
       <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -31,7 +31,14 @@ export function Head() {
 export function App({children}) {
   return (
     <>
-      <AUXHeader title="Site Title" />
+      <AUXHeader
+        title="The Faces of Alice in Wonderland"
+        navigation={[
+          {href: "/slideshows", label: "Slideshows"},
+          {href: "/search", label: "Browse"},
+          {href: "/about", label: "About"},
+        ]}
+      />
       <main id="main-content">{children}</main>
       <TAMUFooter />
     </>
